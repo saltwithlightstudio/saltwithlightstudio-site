@@ -679,22 +679,18 @@
       transform: translateY(0);
     }
 
-    .anniversary-signup__button.is-coming-soon {
-      cursor: default;
-      border-color: rgba(255, 230, 158, 0.42);
-      background:
-        linear-gradient(180deg, rgba(52, 41, 70, 0.96), rgba(24, 18, 38, 0.98)),
-        #211a31;
-      color: rgba(255, 240, 199, 0.86);
-      letter-spacing: 0.16em;
-      box-shadow: inset 0 0 22px rgba(255, 226, 136, 0.06);
+    .anniversary-signup__button.anniversary-signup__button--merch {
+      flex-wrap: wrap;
+      gap: 4px 10px;
+      padding-inline: 12px;
+      background: linear-gradient(180deg, #493655, #231a32);
+      letter-spacing: 0.04em;
     }
 
-    .anniversary-signup__button.is-coming-soon:hover,
-    .anniversary-signup__button.is-coming-soon:focus-visible {
-      transform: none;
-      border-color: rgba(255, 230, 158, 0.42);
-      box-shadow: inset 0 0 22px rgba(255, 226, 136, 0.06);
+    .anniversary-signup__button--merch small {
+      color: var(--gold-soft);
+      font-size: 12px;
+      white-space: nowrap;
     }
 
     .anniversary-signup__deadline {
@@ -8967,6 +8963,9 @@
         </div>
         <div class="anniversary-signup__action">
           <a class="anniversary-signup__button" href="anniversary-tickets.html">前往購票登記 →</a>
+          <a class="anniversary-signup__button anniversary-signup__button--merch" href="assets/anniversary-merch/preview.html">
+            <span>十週年周邊</span><small>看商品與預購 →</small>
+          </a>
           <button type="button" data-open-anniversary-program aria-haspopup="dialog" aria-controls="anniversary-program" hidden>查看演出節目與曲目</button>
         </div>
       </div>
