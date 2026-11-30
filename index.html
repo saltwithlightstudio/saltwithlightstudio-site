@@ -415,30 +415,15 @@
       gap: clamp(18px, 2.4vw, 34px);
     }
 
-    .anniversary-game {
+    .anniversary-visual {
       min-width: 0;
     }
 
-    .anniversary-game__label {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin: 14px 2px 0;
-      color: rgba(255, 243, 203, 0.8);
-      font-family: "Noto Sans TC", "PingFang TC", sans-serif;
-      font-size: 13px;
-      letter-spacing: 0.06em;
-    }
-
-    .anniversary-game__label::before {
-      content: "PLAY";
-      padding: 4px 8px;
-      border: 1px solid rgba(255, 116, 232, 0.58);
-      border-radius: 999px;
-      color: #ffb7f3;
-      font-size: 10px;
-      font-weight: 900;
-      letter-spacing: 0.14em;
+    .anniversary-showcase__actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(8px, 1.4vw, 16px);
+      margin-bottom: clamp(10px, 1.7vw, 20px);
     }
 
     .anniversary-frame {
@@ -460,35 +445,6 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
-    }
-
-    .anniversary-start {
-      position: absolute;
-      z-index: 2;
-      left: 29%;
-      top: 65%;
-      width: 42%;
-      height: 21%;
-      min-height: 44px;
-      border: 2px solid transparent;
-      border-radius: 20%;
-      color: transparent;
-      text-decoration: none;
-      cursor: pointer;
-      transition: filter 220ms ease, transform 220ms ease, box-shadow 220ms ease;
-    }
-
-    .anniversary-start:hover,
-    .anniversary-start:focus-visible {
-      filter: brightness(1.12);
-      transform: scale(1.025);
-      border-color: rgba(255, 230, 158, 0.72);
-      box-shadow: 0 0 34px rgba(238, 180, 72, 0.64), inset 0 0 24px rgba(255, 226, 136, 0.16);
-      outline: none;
-    }
-
-    .anniversary-start:active {
-      transform: scale(0.985);
     }
 
     .anniversary-poster-wall {
@@ -644,12 +600,13 @@
       gap: 12px;
     }
 
-    .anniversary-signup__button {
+    .anniversary-cta {
       display: flex;
       align-items: center;
       justify-content: center;
-      min-height: 62px;
-      padding: 15px 24px;
+      gap: .45em;
+      min-height: clamp(48px, 5vw, 62px);
+      padding: 10px 8px;
       border: 1px solid rgba(255, 230, 158, 0.76);
       border-radius: 10px;
       background:
@@ -657,7 +614,7 @@
         #18346f;
       color: #fff0c7;
       font-family: "Noto Sans TC", "PingFang TC", sans-serif;
-      font-size: 18px;
+      font-size: clamp(14px, 1.65vw, 20px);
       font-weight: 800;
       letter-spacing: 0.08em;
       text-align: center;
@@ -667,30 +624,25 @@
       transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
     }
 
-    .anniversary-signup__button:hover,
-    .anniversary-signup__button:focus-visible {
+    .anniversary-cta:hover,
+    .anniversary-cta:focus-visible {
       transform: translateY(-2px);
       border-color: #fff0b0;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.46), 0 0 28px rgba(216, 173, 91, 0.32);
       outline: none;
     }
 
-    .anniversary-signup__button:active {
+    .anniversary-cta:focus-visible {
+      outline: 2px solid #fff0b0;
+      outline-offset: 3px;
+    }
+
+    .anniversary-cta:active {
       transform: translateY(0);
     }
 
-    .anniversary-signup__button.anniversary-signup__button--merch {
-      flex-wrap: wrap;
-      gap: 4px 10px;
-      padding-inline: 12px;
+    .anniversary-cta.anniversary-cta--merch {
       background: linear-gradient(180deg, #493655, #231a32);
-      letter-spacing: 0.04em;
-    }
-
-    .anniversary-signup__button--merch small {
-      color: var(--gold-soft);
-      font-size: 12px;
-      white-space: nowrap;
     }
 
     .anniversary-signup__deadline {
@@ -7236,11 +7188,6 @@
         width: 100%;
       }
 
-      .anniversary-start {
-        left: 28%;
-        width: 44%;
-      }
-
       .intro {
         min-height: 100svh;
         padding: 76px 0 236px;
@@ -8912,18 +8859,18 @@
             <p class="anniversary-showcase__eyebrow">Salt &amp; Light · 10th Anniversary</p>
             <h2 class="anniversary-showcase__title" id="anniversary-title">十週年音樂會</h2>
           </div>
-          <p class="anniversary-showcase__lead">從 RPG 練團室開始探索，再看看陸續公開的演出樂團主視覺。</p>
+          <p class="anniversary-showcase__lead">十週年音樂會開放購票登記。來看演出樂團海報，也逛逛為音樂會設計的十週年紀念周邊。</p>
         </header>
 
         <div class="anniversary-showcase__layout">
-          <div class="anniversary-game">
+          <div class="anniversary-visual">
+            <nav class="anniversary-showcase__actions" aria-label="十週年音樂會入口">
+              <a class="anniversary-cta" href="anniversary-tickets.html">購票登記 <span aria-hidden="true">→</span></a>
+              <a class="anniversary-cta anniversary-cta--merch" href="assets/anniversary-merch/preview.html">十週年周邊 <span aria-hidden="true">→</span></a>
+            </nav>
             <div class="anniversary-frame">
-              <img class="anniversary-art" src="assets/anniversary-game-entry.png" alt="鹽與光十週年音樂會，六位音樂夥伴站在舞台上，中央有開始遊戲按鈕">
-              <a class="anniversary-start" href="anniversary-rpg.html" target="_blank" aria-label="在新分頁開始鹽與光十週年 RPG 遊戲">
-                <span class="visually-hidden">開始遊戲</span>
-              </a>
+              <img class="anniversary-art" src="assets/anniversary-concert-banner.webp" width="1672" height="941" alt="鹽與光十週年音樂會，六位音樂夥伴站在金色燈光下的舞台上" decoding="async">
             </div>
-            <p class="anniversary-game__label">點擊主視覺上的按鈕，進入十週年 RPG 練團室</p>
           </div>
 
           <div class="anniversary-poster-wall" aria-label="十週年音樂會樂團海報">
@@ -8951,8 +8898,8 @@
     <section class="anniversary-signup" id="anniversary-signup" aria-labelledby="anniversary-signup-title">
       <div class="anniversary-signup__card">
         <div>
-          <p class="anniversary-signup__eyebrow">10th Anniversary · Tickets</p>
-          <h2 id="anniversary-signup-title">十週年音樂會購票</h2>
+          <p class="anniversary-signup__eyebrow">10th Anniversary · Event Info</p>
+          <h2 id="anniversary-signup-title">十週年音樂會資訊</h2>
           <p class="anniversary-signup__lead">來聽鹽與光的夥伴現場演出，也一起享用歐式下午茶。可一次登記多位參加者。</p>
           <ul class="anniversary-signup__meta">
             <li>活動日期｜2027.01.16 SAT</li>
@@ -8962,10 +8909,6 @@
           </ul>
         </div>
         <div class="anniversary-signup__action">
-          <a class="anniversary-signup__button" href="anniversary-tickets.html">前往購票登記 →</a>
-          <a class="anniversary-signup__button anniversary-signup__button--merch" href="assets/anniversary-merch/preview.html">
-            <span>十週年周邊</span><small>看商品與預購 →</small>
-          </a>
           <button type="button" data-open-anniversary-program aria-haspopup="dialog" aria-controls="anniversary-program" hidden>查看演出節目與曲目</button>
         </div>
       </div>
@@ -9594,7 +9537,6 @@
 
     <nav class="main-menu" aria-label="主選單">
       <a href="#anniversary"><span>十週年音樂會</span></a>
-      <a href="#anniversary-signup"><span>購票登記</span></a>
       <a href="#studio"><span>工作室介紹</span></a>
       <a class="is-news-link" href="#news"><span>最新消息</span></a>
       <a href="#courses"><span>課程介紹</span></a>
