@@ -125,126 +125,23 @@ h1 {
 .badge-offer img { display: block; width: 100%; height: auto; }
 .badge-offer figcaption { padding: 7px 8px; font-size: .92rem; font-weight: 650; overflow-wrap: anywhere; }
 .badge-offer figcaption span { margin-inline-end: 4px; color: var(--gold); font-size: .81rem; }
-.badge-picker__quantity { max-width: 11rem; margin: 15px 0 0; }
-#ticket-quantity-help { margin-bottom: 15px; }
-.badge-picker__choices { margin-bottom: 10px; }
-#ticket-badge-choices { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-#ticket-badge-choices select { width: 100%; min-height: 44px; padding: 7px 9px; border: 1px solid var(--outline); border-radius: 8px; background: #1b0a0e; color: var(--paper); font: inherit; }
-.badge-picker__total { margin: 14px 0; padding-bottom: 8px; }
-#badge-ticket-picker button:disabled { opacity: .62; cursor: not-allowed; }
-@media (max-width: 480px) {
-  #ticket-badge-choices { grid-template-columns: minmax(0, 1fr); }
-  .offer-ticket { padding-inline: 12px; }
-}
-fieldset { margin: 0 0 23px; border: 0; padding: 0; min-inline-size: 0; }
-legend {
-  width: 100%;
-  margin-bottom: 14px;
-  padding: 0 0 8px;
-  border-bottom: 1px solid #b8834b62;
-  color: var(--gold);
-  font-weight: 700;
-}
-label { display: grid; gap: 7px; font-size: .91rem; font-weight: 600; min-width: 0; }
-.required-mark { color: var(--gold); font-size: .74rem; margin-inline-start: 4px; }
-.contact-fields, .attendees {
+.ticket-registration { margin: 0 0 28px; }
+.ticket-registration__link {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-}
-input {
-  min-width: 0;
-  width: 100%;
-  border: 1px solid var(--outline);
-  border-radius: 8px;
-  background: #1b0a0e;
-  color: var(--paper);
-  padding: 10px 12px;
-  min-height: 46px;
-  font-size: 1rem;
-}
-input::placeholder { color: #baa491; }
-.quantity-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.stepper { display: grid; grid-template-columns: 44px 62px 44px; gap: 4px; }
-.stepper button {
-  min-height: 44px;
-  border: 1px solid var(--outline);
-  border-radius: 8px;
-  background: #422026;
-  color: var(--gold);
-  font-size: 1.28rem;
-}
-.stepper input { appearance: textfield; text-align: center; padding-inline: 4px; }
-.stepper input::-webkit-inner-spin-button, .stepper input::-webkit-outer-spin-button { appearance: none; }
-.copy-name {
-  display: block;
-  margin: 6px 0 8px auto;
-  border: 0;
-  background: transparent;
-  color: var(--gold);
-  min-height: 40px;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  font-size: .84rem;
-}
-.payment-box { border: 1px solid #b8834b77; border-radius: 10px; padding: 14px; background: #200c10; }
-#official-purchase .payment-box { margin-bottom: 16px; }
-.payment-total {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 8px;
-  border-bottom: 1px solid #b8834b62;
-  padding-bottom: 9px;
-  color: var(--muted);
-  font-size: .92rem;
-}
-.payment-total h3 { margin: 0; color: var(--paper); font-size: 1rem; }
-.payment-total strong { color: var(--gold); font-size: 1rem; font-weight: 800; text-align: right; }
-.bank-details { display: grid; grid-template-columns: minmax(0, 1fr) minmax(92px, 136px); gap: 12px; align-items: center; padding-top: 12px; }
-.bank-info, .bank-info dd, .bank-qr { margin: 0; }
-.bank-info div + div { margin-top: 8px; }
-.bank-info dt, .bank-info small { color: var(--muted); font-size: .8rem; }
-.bank-info dd { font-weight: 650; line-height: 1.5; }
-.bank-info small { display: block; font-weight: 400; }
-.bank-account { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
-.bank-qr-image {
-  aspect-ratio: 1;
-  position: relative;
-  overflow: hidden;
-  border-radius: 6px;
-  background: white;
-}
-.bank-qr-image img {
-  position: absolute;
-  width: 155.17%;
-  height: auto;
-  max-width: none;
-  left: -27.59%;
-  top: -16.83%;
-}
-.bank-qr figcaption { margin-top: 5px; text-align: center; color: var(--muted); font-size: .72rem; }
-.transfer-label { margin-top: 14px; }
-.field-hint { margin: 6px 0 0; color: var(--muted); font-size: .83rem; line-height: 1.55; }
-.submit-button {
-  width: 100%;
-  padding: 13px 20px;
-  min-height: 49px;
+  place-items: center;
+  min-height: 52px;
+  padding: 12px 16px;
   border: 1px solid #fada9a;
   border-radius: 8px;
   background: linear-gradient(#f1d197, #dca75c);
   color: #291214;
   font-weight: 800;
-  letter-spacing: .045em;
+  text-align: center;
+  text-decoration: none;
 }
-.submit-button:hover:enabled { background: #f4d498; }
-.google-forms-link { display: block; text-align: center; text-decoration: none; }
-.google-forms-link:hover { background: #f4d498; }
-.preview-note { color: var(--muted); font-size: .81rem; line-height: 1.6; margin: 12px 0 0; }
-.form-error { color: #ffd0b0; font-size: .92rem; }
-.receipt { padding-top: 12px; }
-.receipt h3 { color: var(--gold); font-size: 1.45rem; margin: 0; }
-.receipt p { margin: 12px 0 22px; line-height: 1.65; overflow-wrap: anywhere; }
+.ticket-registration__link:hover { background: #f4d498; }
+.ticket-registration__link:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.ticket-registration p { margin: 8px 0 0; color: var(--muted); line-height: 1.6; }
 .records-title { margin: 0 0 16px; }
 .records-scroll { overflow-x: auto; }
 .records-table { width: 100%; border-collapse: collapse; text-align: left; }
@@ -259,5 +156,5 @@ input::placeholder { color: #baa491; }
   .desktop-break { display: none; }
 }
 @media (max-width: 480px) {
-  .contact-fields, .attendees { grid-template-columns: minmax(0, 1fr); }
+  .offer-ticket { padding-inline: 12px; }
 }

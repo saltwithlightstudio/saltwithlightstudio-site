@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>購票登記｜鹽與光十週年音樂會</title>
-  <link rel="stylesheet" href="anniversary-tickets.css?v=599-2">
+  <link rel="stylesheet" href="anniversary-tickets.css?v=599-intro-1">
   <link rel="stylesheet" href="assets/anniversary-program.css?v=2">
-  <script src="anniversary-tickets.js?v=599-2" defer></script>
+  <script src="anniversary-tickets.js?v=599-intro-1" defer></script>
   <script src="assets/anniversary-program.js" defer></script>
 </head>
 <body>
@@ -76,58 +76,27 @@
           </dialog>
         </div>
       </section>
-      <section class="ticket-card" aria-labelledby="form-title">
+      <section class="ticket-card" aria-labelledby="offer-title">
         <p class="eyebrow">SALT &amp; LIGHT · 10TH ANNIVERSARY</p>
-        <h2 id="form-title">十週年優惠票</h2>
+        <h2 id="offer-title">十週年優惠票</h2>
         <div class="offer-ticket">
           <p><strong>NT$599</strong> <span>／張</span></p>
           <p class="offer-ticket__includes">音樂會入場 ＋ 歐式下午茶 ＋ 自選紀念徽章一枚</p>
         </div>
+        <div class="ticket-registration">
+          <a class="ticket-registration__link" href="https://docs.google.com/forms/d/e/1FAIpQLSfoPM7SEIDCLqptm98hvbQjg0HtoLkIqJKIgiz0u68e1-ZCiQ/viewform" aria-describedby="ticket-registration-note">前往 Google 表單購票</a>
+          <p id="ticket-registration-note">購票張數、徽章選擇、匯款資訊與登記都在 Google 表單。</p>
+        </div>
         <section class="badge-offer" aria-labelledby="badge-offer-title">
           <h3 id="badge-offer-title">四款紀念徽章</h3>
-          <p class="intro-copy">每張票選一款。幫親友一起登記時，可以為每張票選不同的徽章。</p>
+          <p class="intro-copy">以下為四款徽章的正面和背面。在表單裡可以為每張票選不同的徽章。</p>
           <div class="badge-offer__gallery">
-            <figure data-badge="B01"><img src="assets/anniversary-merch/catzilla-badge-v1.jpg" width="1536" height="1024" alt="酒紅色貓吉拉徽章，附銀色背面"><figcaption><span>B01</span> 貓吉拉 CATZILLA</figcaption></figure>
-            <figure data-badge="B02"><img src="assets/anniversary-merch/aloof-queen-badge-v1.webp" width="1536" height="1024" alt="藍金色妹妹高冷女王徽章，附銀色背面"><figcaption><span>B02</span> 妹妹・高冷女王</figcaption></figure>
-            <figure data-badge="B03"><img src="assets/anniversary-merch/fourcats-badge-pink-v3.webp" width="1536" height="1024" alt="粉紅色四貓小飛警徽章，附銀色背面"><figcaption><span>B03</span> 四貓小飛警</figcaption></figure>
-            <figure data-badge="B04"><img src="assets/anniversary-merch/kuro-kimono-badge-v1.webp" width="1536" height="1024" alt="靛藍色小黑和服吉他徽章，附銀色背面"><figcaption><span>B04</span> 小黑和服吉他</figcaption></figure>
+            <figure><img src="assets/anniversary-merch/catzilla-badge-v1.jpg" width="1536" height="1024" alt="酒紅色貓吉拉徽章，附銀色背面"><figcaption><span>B01</span> 貓吉拉 CATZILLA</figcaption></figure>
+            <figure><img src="assets/anniversary-merch/aloof-queen-badge-v1.webp" width="1536" height="1024" alt="藍金色妹妹高冷女王徽章，附銀色背面"><figcaption><span>B02</span> 妹妹・高冷女王</figcaption></figure>
+            <figure><img src="assets/anniversary-merch/fourcats-badge-pink-v3.webp" width="1536" height="1024" alt="粉紅色四貓小飛警徽章，附銀色背面"><figcaption><span>B03</span> 四貓小飛警</figcaption></figure>
+            <figure><img src="assets/anniversary-merch/kuro-kimono-badge-v1.webp" width="1536" height="1024" alt="靛藍色小黑和服吉他徽章，附銀色背面"><figcaption><span>B04</span> 小黑和服吉他</figcaption></figure>
           </div>
         </section>
-        <p id="orders-status" class="intro-copy" role="status">正在確認購票服務，請先不要匯款。</p>
-        <noscript><p>請開啟瀏覽器的 JavaScript 後再購票，暫時不要匯款。</p></noscript>
-        <div id="google-forms-bridge" hidden>
-          <form id="badge-ticket-picker">
-            <label class="badge-picker__quantity" for="ticket-quantity">購買張數
-              <input id="ticket-quantity" type="number" min="1" max="50" step="1" value="1" required inputmode="numeric" aria-describedby="ticket-quantity-help">
-            </label>
-            <p class="field-hint" id="ticket-quantity-help">每筆可登記 1–50 張。</p>
-            <fieldset class="badge-picker__choices">
-              <legend>每張票的徽章款式</legend>
-              <div id="ticket-badge-choices"></div>
-            </fieldset>
-            <div class="payment-total badge-picker__total"><span>優惠票合計</span><strong id="ticket-offer-total" aria-live="polite">NT$599</strong></div>
-          <div id="official-purchase" hidden>
-          <p class="intro-copy">選好徽章後，請依上方合計匯款。再到 Google 表單填寫購買人姓名、電話、每位參加者姓名和匯款末五碼。</p>
-          <div class="payment-box">
-            <div class="payment-total"><h3>匯款資訊</h3><strong>NT$599 × 購買張數</strong></div>
-            <div class="bank-details">
-              <dl class="bank-info">
-                <div><dt>收款銀行</dt><dd>連線商業銀行（824）<small>總行（6880）</small></dd></div>
-                <div><dt>戶名</dt><dd>李德昌</dd></div>
-                <div><dt>收款帳號</dt><dd class="bank-account">111012370474</dd></div>
-              </dl>
-              <figure class="bank-qr">
-                <div class="bank-qr-image"><img src="assets/anniversary-transfer-reference.png" width="1125" height="1154" alt="連線商業銀行收款帳戶 QR Code"></div>
-                <figcaption>收款帳戶 QR Code</figcaption>
-              </figure>
-            </div>
-          </div>
-          </div>
-            <button id="google-forms-link" type="submit" class="submit-button" disabled>填寫 Google 購票表單</button>
-          </form>
-          <p class="preview-note" id="official-ticket-note" hidden>送出後由工作室核對匯款。資料僅供對帳、聯繫與入場安排使用，請保留匯款紀錄。</p>
-          <p class="preview-note" id="test-ticket-note" hidden>這是本機預覽，請使用有權限的 Google 帳號，填入假資料，不要匯款。</p>
-        </div>
         <section class="ticket-band-posters" id="band-posters" aria-labelledby="band-posters-title">
           <p class="eyebrow">10TH ANNIVERSARY · BANDS</p>
           <h3 id="band-posters-title">樂團海報</h3>
