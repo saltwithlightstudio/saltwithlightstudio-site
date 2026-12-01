@@ -108,6 +108,34 @@ h1 {
   .ticket-band-posters .ticket-band-posters__center { grid-column: 1 / -1; justify-self: center; width: calc((100% - 10px) / 2); }
 }
 .intro-copy { margin: 10px 0 24px; color: var(--muted); line-height: 1.6; }
+.offer-ticket {
+  margin: 16px 0 26px;
+  padding: 14px 16px;
+  border: 1px solid #bd8b4c88;
+  border-radius: 12px;
+  background: linear-gradient(130deg, #512624, #301218 80%);
+}
+.offer-ticket p { margin: 0; }
+.offer-ticket strong { color: #ffe0a7; font-size: clamp(1.85rem, 5vw, 2.65rem); line-height: 1.12; }
+.offer-ticket .offer-ticket__includes { margin-top: 6px; color: var(--muted); }
+.badge-offer h3 { margin: 0; font-size: 1.35rem; }
+.badge-offer .intro-copy { margin-bottom: 14px; }
+.badge-offer__gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.badge-offer figure { margin: 0; border: 1px solid #b8834b77; border-radius: 9px; overflow: hidden; background: #200c10; }
+.badge-offer img { display: block; width: 100%; height: auto; }
+.badge-offer figcaption { padding: 7px 8px; font-size: .92rem; font-weight: 650; overflow-wrap: anywhere; }
+.badge-offer figcaption span { margin-inline-end: 4px; color: var(--gold); font-size: .81rem; }
+.badge-picker__quantity { max-width: 11rem; margin: 15px 0 0; }
+#ticket-quantity-help { margin-bottom: 15px; }
+.badge-picker__choices { margin-bottom: 10px; }
+#ticket-badge-choices { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#ticket-badge-choices select { width: 100%; min-height: 44px; padding: 7px 9px; border: 1px solid var(--outline); border-radius: 8px; background: #1b0a0e; color: var(--paper); font: inherit; }
+.badge-picker__total { margin: 14px 0; padding-bottom: 8px; }
+#badge-ticket-picker button:disabled { opacity: .62; cursor: not-allowed; }
+@media (max-width: 480px) {
+  #ticket-badge-choices { grid-template-columns: minmax(0, 1fr); }
+  .offer-ticket { padding-inline: 12px; }
+}
 fieldset { margin: 0 0 23px; border: 0; padding: 0; min-inline-size: 0; }
 legend {
   width: 100%;
